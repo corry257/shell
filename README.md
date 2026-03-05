@@ -1,2 +1,2 @@
 # shell
-Estudos sobre shell 
+Estudos sobre shell script 
